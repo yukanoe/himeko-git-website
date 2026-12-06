@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HimekoGit: a small, fast Git client</title>
+  <meta name="description" content="A small, fast Git client for Windows, macOS and Linux, written in Rust. It does the everyday Git work and leaves the rest to the command line.">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="https://himekogit.yukanoe.org/">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="HimekoGit">
+  <meta property="og:description" content="A small, fast Git client for Windows, macOS and Linux, written in Rust.">
+  <meta property="og:url" content="https://himekogit.yukanoe.org/">
+  <meta property="og:image" content="https://himekogit.yukanoe.org/images/history.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="#">
+        <img src="images/icon.png" alt="" width="32" height="32">
+        <span>HimekoGit</span>
+      </a>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#download">Download</a>
+        <a href="https://github.com/yukanoe/himeko-git">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <img class="hero-icon" src="images/icon.png" alt="" width="112" height="112">
+        <h1>A small, fast Git client</h1>
+        <p class="lead">For Windows, macOS and Linux, written in Rust. HimekoGit does the everyday Git
+          work and leaves the rest to the command line.</p>
+        <div class="cta">
+          <a class="button primary" id="download-button" href="#download">Download</a>
+          <a class="button" href="https://github.com/yukanoe/himeko-git">View on GitHub</a>
+        </div>
+        <p class="fine" id="download-note">Free and open source (Apache-2.0). Needs
+          <a href="https://git-scm.com">Git</a> 2.38 or newer.</p>
+        <img class="shot hero-shot" src="images/history.png" width="1424" height="1150"
+          alt="The history of a repository with its branches, tags and a commit's diff">
+      </div>
+    </section>
+
+    <section class="philosophy">
+      <div class="wrap narrow">
+        <h2>Keep it simple</h2>
+        <p><em>Himeko</em> (姫子) is Japanese for “little princess”. A little princess does not try to
+          do everything: she keeps to her own role and does it well. HimekoGit is the same, a Git GUI
+          kept as simple as it can be.</p>
+        <ul class="points">
+          <li><strong>Everyday Git, nothing more.</strong> No built-in terminal, issue tracker, pull
+            request review or hosting integration.</li>
+          <li><strong>Git does the work.</strong> Every operation runs the <code>git</code> command
+            line, so HimekoGit behaves exactly as Git does.</li>
+          <li><strong>Safe by default.</strong> Rebase and force push are off until you turn them on
+            in Settings, and they ask before they run.</li>
+          <li><strong>A feature has to earn its place.</strong> When in doubt, it stays out.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <h2>What it does</h2>
+        <div class="grid">
+          <article>
+            <h3>History</h3>
+            <p>Browse and search the history and its diffs, and follow the history of a single
+              file.</p>
+          </article>
+          <article>
+            <h3>Branches and tags</h3>
+            <p>Checkout, create, rename and delete, also on a remote. Merge, rebase and reset, with
+              conflict resolution.</p>
+          </article>
+          <article>
+            <h3>Remotes</h3>
+            <p>Fetch (also quietly in the background), pull, push. Add, edit and remove remotes.
+              Network operations can be cancelled.</p>
+          </article>
+          <article>
+            <h3>Local changes</h3>
+            <p>Stage, unstage or discard whole files or single hunks, then commit. Stashes and
+              submodules too.</p>
+          </article>
+          <article>
+            <h3>Git settings</h3>
+            <p>Your global name and email, line endings, and commit signing with GPG or SSH.</p>
+          </article>
+          <article>
+            <h3>Works with your setup</h3>
+            <p>Credential helpers and SSH config work exactly as they do on the command line.</p>
+          </article>
+        </div>
+
+        <div class="shots">
+          <figure>
+            <img class="shot" src="images/changes.png" width="1424" height="1150" loading="lazy"
+              alt="Local changes with two hunks to stage or discard, a staged file and the commit message">
+            <figcaption>Stage or discard local changes hunk by hunk.</figcaption>
+          </figure>
+          <figure>
+            <img class="shot" src="images/light.png" width="1424" height="1150" loading="lazy"
+              alt="The history in the light theme, with the diff of a new file">
+            <figcaption>A light theme as well as a dark one.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="download">
+      <div class="wrap">
+        <h2>Download</h2>
+        <p class="section-lead">The latest release for your system. HimekoGit updates itself after
+          that. It needs <a href="https://git-scm.com">Git</a> 2.38 or newer.</p>
+        <div class="downloads">
+          <a class="download" data-os="windows-x64"
+            href="https://github.com/yukanoe/himeko-git/releases/latest/download/HimekoGit-win-Setup.exe">
+            <span class="os">Windows</span>
+            <span class="arch">x64</span>
+            <span class="file">HimekoGit-win-Setup.exe</span>
+          </a>
+          <a class="download" data-os="windows-arm64"
+            href="https://github.com/yukanoe/himeko-git/releases/latest/download/HimekoGit-win-arm64-Setup.exe">
+            <span class="os">Windows on ARM</span>
+            <span class="arch">ARM64</span>
+            <span class="file">HimekoGit-win-arm64-Setup.exe</span>
+          </a>
+          <a class="download" data-os="macos"
+            href="https://github.com/yukanoe/himeko-git/releases/latest/download/HimekoGit-macos.dmg">
+            <span class="os">macOS</span>
+            <span class="arch">Apple silicon and Intel</span>
+            <span class="file">HimekoGit-macos.dmg</span>
+          </a>
+          <a class="download" data-os="linux"
+            href="https://github.com/yukanoe/himeko-git/releases/latest/download/HimekoGit.AppImage">
+            <span class="os">Linux</span>
+            <span class="arch">x86_64</span>
+            <span class="file">HimekoGit.AppImage</span>
+          </a>
+        </div>
+
+        <div class="notes">
+          <details>
+            <summary>Windows: “Windows protected your PC”</summary>
+            <p>The installer needs no admin rights and installs for the current user only. The app
+              is not signed yet, so the first time SmartScreen may stop it: click <strong>More
+              info</strong>, then <strong>Run anyway</strong>. Uninstall it from Settings › Apps.</p>
+          </details>
+          <details>
+            <summary>macOS: “cannot be opened” or “is damaged”</summary>
+            <p>Open the disk image and drag HimekoGit to Applications. The app is not notarized yet,
+              so macOS blocks it the first time. Clear the flag once in Terminal:</p>
+            <pre><code>xattr -dr com.apple.quarantine /Applications/HimekoGit.app</code></pre>
+            <p>Or open it with right-click › Open, or go to System Settings › Privacy &amp; Security ›
+              Open Anyway.</p>
+          </details>
+          <details>
+            <summary>Linux: running the AppImage</summary>
+            <p>Make the file executable, then run it:</p>
+            <pre><code>chmod +x HimekoGit.AppImage
+./HimekoGit.AppImage</code></pre>
+          </details>
+        </div>
+        <p class="fine">Older versions and release notes are on the
+          <a href="https://github.com/yukanoe/himeko-git/releases">releases page</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <span>HimekoGit by <a href="https://github.com/yukanoe">yukanoe</a></span>
+      <span>
+        <a href="https://github.com/yukanoe/himeko-git">Source</a> ·
+        <a href="https://github.com/yukanoe/himeko-git/releases">Releases</a> ·
+        <a href="https://github.com/yukanoe/himeko-git/issues">Issues</a> ·
+        <a href="https://github.com/yukanoe/himeko-git/blob/main/LICENSE">Apache-2.0</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="download.js"></script>
+</body>
+</html>
