@@ -1,3 +1,5 @@
+<img src="images/emblem.svg" alt="" width="96" height="96">
+
 # HimekoGit website
 
 The homepage of [HimekoGit](https://github.com/yukanoe/himeko-git), served by GitHub Pages at
