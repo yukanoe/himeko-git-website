@@ -36,7 +36,13 @@
   <main>
     <section class="hero">
       <div class="wrap">
-        <img class="hero-icon" src="images/himeko.png" alt="Himeko, the little princess HimekoGit is named after" width="128" height="128">
+        <button class="flip" type="button" aria-pressed="false"
+          aria-label="HimekoGit's emblem. Turn it over to meet Himeko, the little princess HimekoGit is named after">
+          <span class="flip-card">
+            <img class="flip-face flip-front" src="images/emblem.svg" alt="" width="128" height="128">
+            <img class="flip-face flip-back" src="images/himeko.png" alt="" width="128" height="128">
+          </span>
+        </button>
         <h1>A small, fast Git client</h1>
         <p class="lead">For Windows, macOS and Linux, written in Rust. HimekoGit does the everyday Git
           work and leaves the rest to the command line.</p>
@@ -191,5 +197,6 @@
   </footer>
 
   <script src="download.js"></script>
+  <script src="flip.js"></script>
 </body>
 </html>
